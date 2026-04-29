@@ -1,0 +1,38 @@
+Ansible is an open source tool used for:
+1) Configuration Management
+2) Application Deployment
+3) Task Automation
+4) Orchestration
+5) Provisioning    
+
+Manage and control multiple servers from a single machine
+agentless(requires no software or daemons to be installed on managed nodes)
+automate repetitive tasks , deployment , configuration like installing software, managing services , copying files , executing commands , etc
+Agentless - uses SSH or WinRM for remote connection
+Idempotent - Tasks can be run multiple times without changing the state of the system beyond the initial application
+uses YAML language for playbook writing
+Playbook:- Playbook is a file that contains tasks to be executed on the managed nodes
+
+Components of Ansible:-
+==========================
+1)Control Machine :- where we write and run ansible playbook
+2)Managed Nodes :- machines used from ansible to execute the tasks
+3)Inventory :- list of all the managed nodes
+4)Playbook :- Playbook is a file that contains tasks to be executed on the managed nodes , instructions to install , create , update , delete and run the configuration in the client machine will be written in playbook in .yaml format 
+5)Task :- Task is a single unit of work to be performed on the managed nodes
+6)Module :-  pre written ansible tasks , module is a reusable unit of work that can be executed on the managed nodes
+7)Handler :- Handler is a special type of task that is executed only when a change is made to the managed nodes
+8)Roles :- Role is a way to organize and group related tasks, handlers, and variables together
+
+save time by automating the tasks
+manage multiple servers from a single machine
+reduce manual errors
+ensure consistency across servers
+improve security by automating updates and patches
+streamline deployment process
+provide better visibility and control over infrastructure
+manage large scale deployments easily
+
+written in .yaml file 
+no need to install anything in client machine
+free and open source
